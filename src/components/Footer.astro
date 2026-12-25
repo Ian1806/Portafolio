@@ -1,0 +1,23 @@
+---
+import Icon from './Icon.astro';
+import { site, nav } from '../data/site';
+import { socialLinks, isPending } from '../data/socialLinks';
+const active = socialLinks.filter((l) => !isPending(l.url));
+const year = new Date().getFullYear();
+---
+<footer class="footer">
+  <div class="container">
+    <p class="footer__closing" lang="en">{site.closing}</p>
+    <nav aria-label="Pie de página">
+      <ul class="footer__nav">
+        {nav.map((item) => <li><a class="link" href={`#${item.id}`}>{item.label}</a></li>)}
+      </ul>
+    </nav>
+    <ul class="footer__social">
+      {active.length
+        ? active.map((l) => <li><a href={l.url} aria-label={l.name} target="_blank" rel="noopener noreferrer"><Icon name={l.icon} /></a></li>)
+        : <li class="pending">Redes sociales pendientes de configurar</li>}
+    </ul>
+    <p class="footer__legal">© <span data-year>{year}</span> {site.name}</p>
+  </div>
+</footer>

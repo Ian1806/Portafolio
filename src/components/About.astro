@@ -1,0 +1,23 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import { site, about } from '../data/site';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<section id="sobre-mi" class="section section--light">
+  <div class="container about">
+    <figure class="about__photo" data-reveal>
+      <img src={base + site.photo} alt={`Fotografía de ${site.name}`} width="640" height="800" loading="lazy" decoding="async" />
+    </figure>
+    <div>
+      <SectionHeading number="01" eyebrow="Sobre mí" title="Curiosidad, criterio y ganas de construir." />
+      <dl class="about__list">
+        {about.map((item) => (
+          <div data-reveal>
+            <dt>{item.title}</dt>
+            <dd>{item.text}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </div>
+</section>

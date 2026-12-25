@@ -1,0 +1,21 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import Icon from './Icon.astro';
+import { skills } from '../data/skills';
+---
+<section id="habilidades" class="section">
+  <div class="container">
+    <SectionHeading number="02" eyebrow="Habilidades" title="Tecnologías con las que trabajo y aprendo." />
+    <div class="grid grid--3">
+      {skills.map((group) => (
+        <article class="card skill" data-reveal>
+          <h3>{group.category}</h3>
+          <p class="muted">{group.note}</p>
+          <ul>
+            {group.items.map((item) => <li><Icon name={item.icon} size={22} /><span>{item.name}</span></li>)}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

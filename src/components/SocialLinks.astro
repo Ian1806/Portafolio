@@ -1,0 +1,22 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import Icon from './Icon.astro';
+import { socialLinks, isPending } from '../data/socialLinks';
+---
+<section id="plataformas" class="section section--light">
+  <div class="container">
+    <SectionHeading number="04" eyebrow="Plataformas" title="Dónde encontrar lo que hago." />
+    <ul class="grid grid--4 platforms">
+      {socialLinks.map((link) => (
+        <li data-reveal>
+          <a class="card platform" href={isPending(link.url) ? undefined : link.url} target="_blank" rel="noopener noreferrer">
+            <Icon name={link.icon} size={28} />
+            <strong>{link.name}</strong>
+            <span>{link.description}</span>
+            {isPending(link.url) && <em class="pending">Enlace pendiente</em>}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

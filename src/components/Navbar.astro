@@ -1,0 +1,18 @@
+---
+import { site, nav } from '../data/site';
+---
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a class="logo" href="#inicio" aria-label={`${site.name}, ir al inicio`}>{site.logo}</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="sr-only">Menú</span>
+      <span class="menu-toggle__lines" aria-hidden="true"></span>
+    </button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        {nav.map((item) => <li><a data-nav href={`#${item.id}`}>{item.label}</a></li>)}
+      </ul>
+      <a class="button button--small" href="#contacto">Hablemos</a>
+    </nav>
+  </div>
+</header>

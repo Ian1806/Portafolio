@@ -1,0 +1,19 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import Icon from './Icon.astro';
+import { services } from '../data/services';
+---
+<section id="servicios" class="section">
+  <div class="container">
+    <SectionHeading number="05" eyebrow="Servicios" title="En qué puedo ayudarte." lead="Cada proyecto es distinto: conversemos sobre su alcance antes de empezar." />
+    <ul class="grid grid--3 services">
+      {services.map((service) => (
+        <li data-reveal>
+          <Icon name={service.icon} size={32} />
+          <h3>{service.title}</h3>
+          <p>{service.description}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

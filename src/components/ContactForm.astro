@@ -1,0 +1,27 @@
+---
+import { site } from '../data/site';
+const fields = [
+  { name: 'name', label: 'Nombre', type: 'text', auto: 'name', min: 2, max: 80 },
+  { name: 'email', label: 'Correo electrónico', type: 'email', auto: 'email', min: 5, max: 120 },
+  { name: 'subject', label: 'Asunto', type: 'text', auto: 'off', min: 3, max: 120 },
+];
+---
+<form id="contact-form" class="form" method="post" action={site.formEndpoint || undefined} data-endpoint={site.formEndpoint} data-reveal>
+  {fields.map((f) => (
+    <div class="field">
+      <label for={f.name}>{f.label}</label>
+      <input id={f.name} name={f.name} type={f.type} autocomplete={f.auto} minlength={f.min} maxlength={f.max} required aria-describedby={`${f.name}-error`} />
+      <small id={`${f.name}-error`} class="field__error"></small>
+    </div>
+  ))}
+  <div class="field">
+    <label for="message">Mensaje</label>
+    <textarea id="message" name="message" rows="5" minlength="10" maxlength="3000" required aria-describedby="message-error"></textarea>
+    <small id="message-error" class="field__error"></small>
+  </div>
+  <input class="sr-only" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <button class="button button--light" type="submit" disabled>Enviar mensaje</button>
+  <p class="form__status" role="status">
+    {site.formEndpoint ? '' : 'El formulario aún no está conectado a un servicio de envío.'}
+  </p>
+</form>

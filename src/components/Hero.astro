@@ -1,0 +1,29 @@
+---
+import { site } from '../data/site';
+---
+<section id="inicio" class="hero">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow enter">{site.name} · {site.role}</p>
+      <h1 class="enter" lang="en">{site.headline}</h1>
+      <p class="lead enter">{site.intro}</p>
+      <div class="actions enter">
+        <a class="button" href="#proyectos">Ver proyectos</a>
+        <a class="button button--ghost" href="#contacto">Contactarme</a>
+      </div>
+      <dl class="hero__meta enter">
+        <div><dt>Especialidad</dt><dd>{site.specialty}</dd></div>
+        <div><dt>Filosofía</dt><dd>{site.philosophy}</dd></div>
+      </dl>
+    </div>
+    <div class="hero__art" aria-hidden="true">
+      <span class="shape shape--circle"></span>
+      <span class="shape shape--square"></span>
+      <div class="code-card">
+        <div class="code-card__bar"><i></i><i></i><i></i><span>idea.ts</span></div>
+        <pre><code><span class="k">const</span> proyecto = {'{'}{'\n'}  idea: <span class="s">'tuya'</span>,{'\n'}  diseño: <span class="s">'con intención'</span>,{'\n'}  código: <span class="s">'limpio'</span>,{'\n'}{'}'};{'\n\n'}<span class="k">await</span> construir(proyecto);</code></pre>
+      </div>
+      <span class="tag-float">&lt;/&gt;</span>
+    </div>
+  </div>
+</section>

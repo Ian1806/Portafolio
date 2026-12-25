@@ -1,0 +1,22 @@
+---
+import Icon from './Icon.astro';
+import { site } from '../data/site';
+import { socialLinks, isPending } from '../data/socialLinks';
+const main = socialLinks.filter((l) => l.name === 'LinkedIn' || l.name === 'GitHub');
+---
+<ul class="contact-links">
+  <li>
+    <Icon name="mail" />
+    {site.email
+      ? <a class="link" href={`mailto:${site.email}`}>{site.email}</a>
+      : <span class="pending">Correo pendiente</span>}
+  </li>
+  {main.map((link) => (
+    <li>
+      <Icon name={link.icon} />
+      {isPending(link.url)
+        ? <span class="pending">{link.name} pendiente</span>
+        : <a class="link" href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a>}
+    </li>
+  ))}
+</ul>

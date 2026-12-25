@@ -1,0 +1,19 @@
+@font-face { font-family: 'Lora'; src: url('../assets/fonts/lora.woff') format('woff'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('../assets/fonts/dmsans.woff') format('woff'); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --coffee-900: #3B2923;
+  --coffee-800: #50382F;
+  --coffee-600: #765442;
+  --caramel: #A77B55;
+  --beige: #D8C3A5;
+  --cream: #F4EFE6;
+  --white: #FAF8F3;
+
+  --serif: 'Lora', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --radius: 18px;
+  --gap: clamp(1rem, 2vw, 1.75rem);
+  --section: clamp(4.5rem, 10vw, 8.5rem);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}

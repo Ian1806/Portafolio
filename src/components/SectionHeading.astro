@@ -1,0 +1,9 @@
+---
+interface Props { number: string; eyebrow: string; title: string; lead?: string }
+const { number, eyebrow, title, lead } = Astro.props;
+---
+<header class="heading" data-reveal>
+  <p class="eyebrow"><span>{number}</span> {eyebrow}</p>
+  <h2>{title}</h2>
+  {lead && <p class="lead">{lead}</p>}
+</header>
