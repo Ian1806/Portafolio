@@ -2,7 +2,8 @@
 .navbar { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--cream) 86%, transparent); backdrop-filter: blur(14px); border-bottom: 1px solid transparent; }
 .navbar.is-scrolled, .navbar.is-open { border-color: var(--beige); }
 .navbar__inner { display: flex; align-items: center; justify-content: space-between; min-height: 72px; }
-.logo { font: 600 1.6rem var(--serif); text-decoration: none; }
+.logo { display: flex; align-items: center; text-decoration: none; }
+.logo img { display: block; width: 48px; height: 48px; object-fit: contain; }
 .menu, .menu ul { display: flex; align-items: center; gap: 1.7rem; }
 .menu ul a { text-decoration: none; font-size: .95rem; padding: .4rem 0; border-bottom: 2px solid transparent; }
 .menu ul a:hover { border-color: var(--beige); }
