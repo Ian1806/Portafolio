@@ -15,7 +15,7 @@ export const site = {
 };
 
 export const about = [
-  { title: 'Presentación', text: 'Hola, soy Jimena Rivas. Creo sitios web claros y agradables de usar. [Cuenta en dos o tres líneas quién eres y qué te mueve.]' },
+  { title: 'Presentación', text: 'Hola, soy Jimena Rivas. Creo diseños claros y agradables de usar. [Cuenta en dos o tres líneas quién eres y qué te mueve.]' },
   { title: 'Experiencia', text: '[Describe solo lo que hayas hecho de verdad: proyectos personales, prácticas, encargos o aprendizaje autodidacta.]' },
   { title: 'Intereses tecnológicos', text: 'Desarrollo web, automatización y [otros temas que te interesen].' },
   { title: 'Filosofía de trabajo', text: 'Comunicación clara, soluciones sencillas y atención a los detalles.' },

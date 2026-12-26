@@ -10,7 +10,7 @@ export const socialLinks: SocialLink[] = [
   { name: 'CodePen', icon: 'codepen', description: 'Pruebas de interfaz y animaciones.', url: 'https://codepen.io/TU-USUARIO' },
   { name: 'freeCodeCamp', icon: 'freecodecamp', description: 'Mi recorrido de aprendizaje.', url: 'https://www.freecodecamp.org/TU-USUARIO' },
   { name: 'LinkedIn', icon: 'linkedin', description: 'Perfil profesional y contacto.', url: 'https://www.linkedin.com/in/TU-USUARIO' },
-  { name: 'Behance', icon: 'behance', description: 'Diseño visual e interfaces.', url: 'https://www.behance.net/TU-USUARIO' },
+  { name: 'Behance', icon: 'behance', description: 'Diseño visual e interfaces.', url: 'https://www.behance.net/gallery/249188817/PORTAFOLIO-2026' },
   { name: 'Dev.to', icon: 'devto', description: 'Notas y artículos técnicos.', url: 'https://dev.to/TU-USUARIO' },
 ];
 
