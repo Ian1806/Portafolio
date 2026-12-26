@@ -11,7 +11,7 @@ export const site = {
   closing: 'Creando con intención. Diseñando con pasión.',
   email: 'jimenarivas@gmail.com',                          // ej.: 'hola@tudominio.com'
   formEndpoint: 'https://www.behance.net/gallery/249188817/PORTAFOLIO-2026',                   // ej.: 'https://formspree.io/f/abcdwxyz'
-  photo: 'images/foto-pendiente.svg', // sustituye por 'images/mi-foto.jpg'
+  photo: 'images/Foto-perfil.jpeg', // sustituye por 'images/mi-foto.jpg'
 };
 
 export const about = [
